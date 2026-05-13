@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Web site created using create-react-app" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.ico" />
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <title>Prasanvi Cyber Security Solutions PVT LTD</title>
+  <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+  <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+</head>
+
+<body>
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <div id="root"></div>
+
+  <!-- Google Calendar Appointment Scheduling begin -->
+  <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+  <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+  <script>
+    (function () {
+      var target = document.getElementById('schedule-button');  // Replace 'your-div-id' with the actual ID of your div
+      if (target) {
+        window.addEventListener('onload', function () {
+          calendar.schedulingButton.load({
+            url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3SdXobAUVwhYiQUzwktBfQgEiajqD5n6m7v80ND6-IDF5c0wphHm_MqD2KByPjylI7sBcO86iS?gv=true',
+            color: '#039BE5',
+            label: 'Book an appointment',
+            target: target,
+          });
+        });
+      }
+    })();
+  </script>
+  <!-- end Google Calendar Appointment Scheduling -->
+</body>
+
+</html>
